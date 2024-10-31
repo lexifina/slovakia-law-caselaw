@@ -1,0 +1,11 @@
+{
+  "path": "slovakia/national/caselaw",
+  "name": "Slovakia: case law",
+  "language": "sk",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "sk/national/caselaw",
+  "coverage": "32,506 decisions of the Slovak courts from the Ministry of Justice portal, one file and one commit each, dated the day issued",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
