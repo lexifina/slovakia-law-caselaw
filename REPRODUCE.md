@@ -1,0 +1,1 @@
+Built by Lexifina's skcaselaw scripts: fetch.py reads the Ministry of Justice portal's decision register (obcan.justice.sk/pilot/api/ress-isu-service/v1/rozhodnutie) court type by court type and month by month and takes the text layer of each published PDF; build.py writes one file and one commit per decision in that order and leaves out protected cases.
